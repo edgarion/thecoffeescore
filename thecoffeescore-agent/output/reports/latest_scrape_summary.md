@@ -1,8 +1,8 @@
 # The Coffee Score · Reporte Diario de Agente Automatizado
 
-- **Fecha de Ejecución**: 16/12/2026 02:42:36
-- **Tiempo Total**: 13.14 segundos
-- **Productos Procesados y Validados**: 180 cafés de especialidad
+- **Fecha de Ejecución**: 16/12/2026 17:40:12
+- **Tiempo Total**: 12.39 segundos
+- **Productos Procesados y Validados**: 181 cafés de especialidad
 
 ---
 
@@ -147,6 +147,7 @@
 | **La Cabra** | [La Cabra — Jose Guevara - Single Serve](https://lacabra.dk/products/jose-guevara-single-serve) | Origen Seleccionado | Lavado / Natural | Chocolate con leche, Fruta madura, Caramelo | 105.0 € | `/home/runner/work/thecoffeescore/thecoffeescore/thecoffeescore-agent/output/images/la-cabra-jose-guevara-single-serve.webp` |
 | **La Cabra** | [La Cabra — K.H. Würtz Graphite Collection](https://lacabra.dk/products/k-h-wurtz-graphite-collection) | Origen Seleccionado | Lavado / Natural | Chocolate con leche, Fruta madura, Caramelo | 699.0 € | `/home/runner/work/thecoffeescore/thecoffeescore/thecoffeescore-agent/output/images/la-cabra-kh-würtz-graphite-collection.webp` |
 | **La Cabra** | [La Cabra — Kiangoi - Single Serve](https://lacabra.dk/products/kiangoi-single-serve) | Origen Seleccionado | Lavado / Natural | Chocolate con leche, Fruta madura, Caramelo | 100.0 € | `/home/runner/work/thecoffeescore/thecoffeescore/thecoffeescore-agent/output/images/la-cabra-kiangoi-single-serve.webp` |
+| **La Cabra** | [La Cabra — Kii](https://lacabra.dk/products/kii) | Origen Seleccionado | Lavado / Natural | Chocolate con leche, Fruta madura, Caramelo | 155.0 € | `/home/runner/work/thecoffeescore/thecoffeescore/thecoffeescore-agent/output/images/la-cabra-kii.webp` |
 | **Onyx Coffee Lab** | [Onyx Coffee Lab — "Bro, we're a tech startup..."](https://onyxcoffeelab.com/products/bro-were-a-tech-startup) | Origen Seleccionado | Lavado / Natural | Chocolate con leche, Fruta madura, Caramelo | 82.8 € | `/home/runner/work/thecoffeescore/thecoffeescore/thecoffeescore-agent/output/images/onyx-coffee-lab-bro-were-a-tech-startup.webp` |
 | **Onyx Coffee Lab** | [Onyx Coffee Lab — "That one time in Italy..."](https://onyxcoffeelab.com/products/that-one-time-in-italy) | Origen Seleccionado | Lavado / Natural | Chocolate con leche, Fruta madura, Caramelo | 52.44 € | `/home/runner/work/thecoffeescore/thecoffeescore/thecoffeescore-agent/output/images/onyx-coffee-lab-that-one-time-in-italy.webp` |
 | **Onyx Coffee Lab** | [Onyx Coffee Lab — (PRODUCT)RED - Gift Subscription - 12 months](https://onyxcoffeelab.com/products/productred-gift-subscription-12-months) | Origen Seleccionado | Lavado / Natural | Chocolate con leche, Fruta madura, Caramelo | 253.0 € | `/home/runner/work/thecoffeescore/thecoffeescore/thecoffeescore-agent/output/images/onyx-coffee-lab-productred-gift-subscription-12-months.webp` |
