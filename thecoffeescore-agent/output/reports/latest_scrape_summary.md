@@ -1,7 +1,7 @@
 # The Coffee Score · Reporte Diario de Agente Automatizado
 
-- **Fecha de Ejecución**: 23/12/2026 14:30:08
-- **Tiempo Total**: 12.48 segundos
+- **Fecha de Ejecución**: 24/12/2026 14:30:24
+- **Tiempo Total**: 12.57 segundos
 - **Productos Procesados y Validados**: 182 cafés de especialidad
 
 ---
@@ -64,7 +64,7 @@
 | **Syra Coffee** | [Syra Coffee — Decaf Pack](https://syra.coffee/products/decaf-pack) | Colombia | Lavado / Natural | Chocolate con leche, Fruta madura, Caramelo | 35.0 € | `/home/runner/work/thecoffeescore/thecoffeescore/thecoffeescore-agent/output/images/syra-coffee-decaf-pack.webp` |
 | **Syra Coffee** | [Syra Coffee — Discovery Kit Christmas Edition](https://syra.coffee/products/discovery-kit) | Origen Seleccionado | Lavado / Natural | Chocolate con leche, Fruta madura, Caramelo | 34.0 € | `/home/runner/work/thecoffeescore/thecoffeescore/thecoffeescore-agent/output/images/syra-coffee-discovery-kit-christmas-edition.webp` |
 | **Syra Coffee** | [Syra Coffee — El Jardín](https://syra.coffee/products/el-jardin) | Honduras | Lavado / Natural | Chocolate con leche, Fruta madura, Caramelo | 16.5 € | `/home/runner/work/thecoffeescore/thecoffeescore/thecoffeescore-agent/output/images/syra-coffee-el-jardín.webp` |
-| **Syra Coffee** | [Syra Coffee — Espumador de leche- Bialetti](https://syra.coffee/products/bialetti-espumador-de-leche) | Origen Seleccionado | Lavado / Natural | Chocolate con leche, Fruta madura, Caramelo | 33.0 € | `/home/runner/work/thecoffeescore/thecoffeescore/thecoffeescore-agent/output/images/syra-coffee-espumador-de-leche-bialetti.webp` |
+| **Syra Coffee** | [Syra Coffee — Espresso Pack](https://syra.coffee/products/espresso-pack) | Brasil | Lavado / Natural | Chocolate con leche, Fruta madura, Caramelo | 45.0 € | `/home/runner/work/thecoffeescore/thecoffeescore/thecoffeescore-agent/output/images/syra-coffee-espresso-pack.webp` |
 | **Right Side Coffee** | [Right Side Coffee — Abrar Keno Natural Espresso](https://rightsidecoffee.com/products/abrar-keno-natural) | Origen Seleccionado | Lavado / Natural | Chocolate con leche, Fruta madura, Caramelo | 12.0 € | `/home/runner/work/thecoffeescore/thecoffeescore/thecoffeescore-agent/output/images/right-side-coffee-abrar-keno-natural-espresso.webp` |
 | **Right Side Coffee** | [Right Side Coffee — AeroPress](https://rightsidecoffee.com/products/aeropress) | Origen Seleccionado | Lavado / Natural | Chocolate con leche, Fruta madura, Caramelo | 35.5 € | `/home/runner/work/thecoffeescore/thecoffeescore/thecoffeescore-agent/output/images/right-side-coffee-aeropress.webp` |
 | **Right Side Coffee** | [Right Side Coffee — AeroPress Go](https://rightsidecoffee.com/products/aeropress-go) | Origen Seleccionado | Lavado / Natural | Chocolate con leche, Fruta madura, Caramelo | 38.5 € | `/home/runner/work/thecoffeescore/thecoffeescore/thecoffeescore-agent/output/images/right-side-coffee-aeropress-go.webp` |
