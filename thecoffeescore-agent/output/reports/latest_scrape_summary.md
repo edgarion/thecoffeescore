@@ -1,7 +1,7 @@
 # The Coffee Score · Reporte Diario de Agente Automatizado
 
-- **Fecha de Ejecución**: 30/12/2026 14:47:34
-- **Tiempo Total**: 10.90 segundos
+- **Fecha de Ejecución**: 31/12/2026 14:58:44
+- **Tiempo Total**: 13.44 segundos
 - **Productos Procesados y Validados**: 182 cafés de especialidad
 
 ---
@@ -16,7 +16,6 @@
 | **Nomad Coffee** | [Nomad Coffee — Acaia Balanza Pearl](https://nomadcoffee.es/products/acaia-balanza-pearl) | Origen Seleccionado | Lavado / Natural | Chocolate con leche, Fruta madura, Caramelo | 196.0 € | `/home/runner/work/thecoffeescore/thecoffeescore/thecoffeescore-agent/output/images/nomad-coffee-acaia-balanza-pearl.webp` |
 | **Nomad Coffee** | [Nomad Coffee — Ají Fellows Farms](https://nomadcoffee.es/products/aji-fellows-farms) | Origen Seleccionado | Lavado / Natural | Chocolate con leche, Fruta madura, Caramelo | 23.5 € | `/home/runner/work/thecoffeescore/thecoffeescore/thecoffeescore-agent/output/images/nomad-coffee-ají-fellows-farms.webp` |
 | **Nomad Coffee** | [Nomad Coffee — Albino Ibias](https://nomadcoffee.es/products/albino-ibias) | Origen Seleccionado | Lavado / Natural | Chocolate con leche, Fruta madura, Caramelo | 34.0 € | `/home/runner/work/thecoffeescore/thecoffeescore/thecoffeescore-agent/output/images/nomad-coffee-albino-ibias.webp` |
-| **Nomad Coffee** | [Nomad Coffee — Alipio Palomino](https://nomadcoffee.es/products/alipio-palomino) | Origen Seleccionado | Lavado / Natural | Chocolate con leche, Fruta madura, Caramelo | 32.0 € | `/home/runner/work/thecoffeescore/thecoffeescore/thecoffeescore-agent/output/images/nomad-coffee-alipio-palomino.webp` |
 | **Nomad Coffee** | [Nomad Coffee — APAX - Concentrados minerales nano box](https://nomadcoffee.es/products/apax-concentrados-minerales) | Origen Seleccionado | Lavado / Natural | Chocolate con leche, Fruta madura, Caramelo | 69.5 € | `/home/runner/work/thecoffeescore/thecoffeescore/thecoffeescore-agent/output/images/nomad-coffee-apax-concentrados-minerales-nano-box.webp` |
 | **Nomad Coffee** | [Nomad Coffee — Banda reflectante wrap TotXRes](https://nomadcoffee.es/products/cintas-reflectantes-totxres) | Origen Seleccionado | Lavado / Natural | Chocolate con leche, Fruta madura, Caramelo | 12.0 € | `/home/runner/work/thecoffeescore/thecoffeescore/thecoffeescore-agent/output/images/nomad-coffee-banda-reflectante-wrap-totxres.webp` |
 | **Nomad Coffee** | [Nomad Coffee — BARISTA ESENCIAL I](https://nomadcoffee.es/products/barista-esencial-i) | Origen Seleccionado | Lavado / Natural | Chocolate con leche, Fruta madura, Caramelo | 250.0 € | `/home/runner/work/thecoffeescore/thecoffeescore/thecoffeescore-agent/output/images/nomad-coffee-barista-esencial-i.webp` |
@@ -40,6 +39,7 @@
 | **Nomad Coffee** | [Nomad Coffee — Cafetera Sage the Luxe Brewer](https://nomadcoffee.es/products/cafetera-sage-the-luxe-brewer) | Origen Seleccionado | Lavado / Natural | Chocolate con leche, Fruta madura, Caramelo | 299.0 € | `/home/runner/work/thecoffeescore/thecoffeescore/thecoffeescore-agent/output/images/nomad-coffee-cafetera-sage-the-luxe-brewer.webp` |
 | **Nomad Coffee** | [Nomad Coffee — Camiseta "Roasted in Poblenou"](https://nomadcoffee.es/products/camiseta-roasted-in-poblenou) | Origen Seleccionado | Lavado / Natural | Chocolate con leche, Fruta madura, Caramelo | 35.0 € | `/home/runner/work/thecoffeescore/thecoffeescore/thecoffeescore-agent/output/images/nomad-coffee-camiseta-roasted-in-poblenou.webp` |
 | **Nomad Coffee** | [Nomad Coffee — Camiseta ICE - Manga corta](https://nomadcoffee.es/products/camiseta-blanca-iced-coffee-manga-corta) | Origen Seleccionado | Lavado / Natural | Chocolate con leche, Fruta madura, Caramelo | 35.0 € | `/home/runner/work/thecoffeescore/thecoffeescore/thecoffeescore-agent/output/images/nomad-coffee-camiseta-ice-manga-corta.webp` |
+| **Nomad Coffee** | [Nomad Coffee — Camiseta LOGISTICS - Manga larga](https://nomadcoffee.es/products/camiseta-logistics-manga-larga) | Origen Seleccionado | Lavado / Natural | Chocolate con leche, Fruta madura, Caramelo | 40.0 € | `/home/runner/work/thecoffeescore/thecoffeescore/thecoffeescore-agent/output/images/nomad-coffee-camiseta-logistics-manga-larga.webp` |
 | **Syra Coffee** | [Syra Coffee — Aeropress](https://syra.coffee/products/aeropress) | Origen Seleccionado | Lavado / Natural | Chocolate con leche, Fruta madura, Caramelo | 34.0 € | `/home/runner/work/thecoffeescore/thecoffeescore/thecoffeescore-agent/output/images/syra-coffee-aeropress.webp` |
 | **Syra Coffee** | [Syra Coffee — Aeropress Clear](https://syra.coffee/products/aeropress-clear) | Origen Seleccionado | Lavado / Natural | Chocolate con leche, Fruta madura, Caramelo | 49.0 € | `/home/runner/work/thecoffeescore/thecoffeescore/thecoffeescore-agent/output/images/syra-coffee-aeropress-clear.webp` |
 | **Syra Coffee** | [Syra Coffee — Aeropress GO](https://syra.coffee/products/aeropress-go) | Origen Seleccionado | Lavado / Natural | Chocolate con leche, Fruta madura, Caramelo | 41.0 € | `/home/runner/work/thecoffeescore/thecoffeescore/thecoffeescore-agent/output/images/syra-coffee-aeropress-go.webp` |
